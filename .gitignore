@@ -27,3 +27,6 @@ rtob-kurumsal-kimlik/04-Ornek-Tasarimlar/
 Örnek Şablonlar/11-Acil-Durum-Kriz-Cagrisi/
 Örnek Şablonlar/12-Instagram-Story-3lu-Akis/
 Örnek Şablonlar/13-Instagram-Reels-Kapagi/
+
+# Intermediate PDF build artifacts (final PDF is tracked)
+_pdf-build/

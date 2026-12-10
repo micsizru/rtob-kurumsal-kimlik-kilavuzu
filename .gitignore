@@ -1,0 +1,29 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
+
+# Internal / excluded docs & sample folders
+RTOB-KKK.txt
+RTOB-KKK.md
+rtob-kurumsal-kimlik/01-Logo/deneme-logo.png
+rtob-kurumsal-kimlik/04-Ornek-Tasarimlar/
+Örnek Şablonlar/01-Durum-Raporu-Toplanti/
+Örnek Şablonlar/05-Tebrik-Hayirli-Olsun-Rozetsiz/
+Örnek Şablonlar/10-Taziye-Yas-Anma/
+Örnek Şablonlar/11-Acil-Durum-Kriz-Cagrisi/
+Örnek Şablonlar/12-Instagram-Story-3lu-Akis/
+Örnek Şablonlar/13-Instagram-Reels-Kapagi/

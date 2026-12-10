@@ -1,7 +1,7 @@
 # Rusya Türk Öğrenci Birliği (RTÖB) — Kurumsal Kimlik Kılavuzu (`rtob-kurumsal-kimlik`)
 
-**Durum:** Aktif Standart  
-**Resmi Kurum Adı:** Rusya Türk Öğrenci Birliği (**RTÖB**) · *Союз Турецких Студентов в России*  
+
+**Kurum Adı:** Rusya Türk Öğrenci Birliği (**RTÖB**) · *Союз Турецких Студентов в России*  
 **Aktif Hesaplar:** Instagram `@rusya_ogrenciler` · LinkedIn `Rusya Türk Öğrenci Birliği`
 
 Bu depo, Rusya Türk Öğrenci Birliği'nin (RTÖB) görsel kimlik standartlarını, renk paletlerini, tipografi kurallarını, logo varlıklarını ve sosyal medya / yapay zeka destekli içerik üretim şablonlarını içerir.

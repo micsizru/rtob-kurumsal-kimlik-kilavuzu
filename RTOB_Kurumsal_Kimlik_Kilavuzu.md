@@ -15,13 +15,15 @@
 > 2. **Yayıncı Kimliği ve İmza Sırası Kilidi:** Kullanıcı tarafından açıkça aksi belirtilmedikçe yayıncı kurum her zaman **Rusya Türk Öğrenci Birliği (RTÖB)**'dir. Kullanıcının yüklediği görsellerde başka bir kulüp, marka, üniversite veya kurum logosu yer alsa bile bu görsel yalnızca içerik olarak kullanılır; yayıncı kimliği, hitap dili ve alt imza asla o görsele göre değiştirilemez. Alt imzada her zaman **önce kalıcı kurum adı, sonra geçici platform adresi** yazılır: **`Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler`**. Ters sıra kesinlikle yasaktır.
 > 3. **Meta-Etiket Yasağı & Rozet Anlam Testi:** `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU`, `TAZİYE MESAJI`, `DUYURU KARTI` gibi iç sınıflandırma isimleri görselin hiçbir yerine **ASLA YAZILMAZ**. Üst rozet zorunlu değildir; yalnızca okuyucuya başlıktan farklı ve somut bir bağlam *(şehir adı, seri adı veya acil alarm)* veriyorsa konur.
 > 4. **Anti-Yavanlık Yasası (İki Görsel Rejim):** Bilgi/haber gönderileri ferah beyaz iskelet kullanır (**Rejim A**). Milli/dini bayramlar ve anmalar ise **duygu/atmosfer gönderisidir (Rejim B)**: Boş beyaz sayfa ortasına küçük kare kutu/clipart ikon koymak **KESİNLİKLE YASAKTIR**; görsel atmosfer tuvalin en az **`%65–100`'ünü** kaplar ve başlık en az `64–84 pt`, 2 satırlı güçlü tipografi olur.
-> 5. **Logo Bağımlılığı ve Güvenlik:** Görsel üreten AI'lara **asla RTÖB logosunu sıfırdan çizdirme**. Orijinal `rtob-logo-seffaf.png` sohbete yüklendiyse doğrudan yerleştir; **yüklenmediyse görselde sağ üst `92×92 px` alanı tertemiz boş bırak (görselin içine asla uyarı, kutu veya yer tutucu çizme)** ve yalnızca sohbet metninde tek satırla *"Logo dosyası yüklenmediği için sağ üst boş bırakıldı."* bilgisini ver.
+> 5. **Logo Bağımlılığı, Konum Kilidi ve Güvenlik:** Görsel üreten AI'lara **asla RTÖB logosunu sıfırdan çizdirme**. Orijinal `rtob-logo-seffaf.png` sohbete yüklendiyse **`4:5` postta sağ üst (`x=912, y=46, 92×92 px`)**, **`9:16` Story'de sağ üst (`x=912, y=152, 92×92 px`)** konumuna doğrudan yerleştir; **yüklenmediyse bu `92×92 px` alanı tertemiz boş bırak (görselin içine asla uyarı, kutu veya yer tutucu çizme)** ve yalnızca sohbet metninde tek satırla *"Logo dosyası yüklenmediği için sağ üst boş bırakıldı."* bilgisini ver. Logoya **dış parlama (outer glow), gölge (drop shadow) veya efekt eklemek** ve logonun hemen altına/yanına **kurum adını tekrar yazmak KESİNLİKLE YASAKTIR**.
 > 6. **Fotoğraf Onuru:** Yatay (`4:3` / `16:9`) fotoğraflara **asla siyah şerit (letterbox)** ekleme, fotoğrafı sündürme ve **insan yüzü/kişileri kesme**. *(Boş duvar, tavan, masa veya zemin gibi önemsiz kenar alanları kompozisyonu dengelemek için kontrollü kırpılabilir.)*
 > 7. **Devam Slaytı Sadelik Yasası:** Fotoğraflı etkinlik/toplantı gönderilerinde 2. ve sonraki slaytlar **Temiz Galeri Çerçevesi**dir; gereksiz madde kutusu veya uzun paragraf eklenmez. Uzun metin **caption**'a yazılır.
 > 8. **Sabit Çıktı Sözleşmesi:** Her içerik üretim talebinde Bölüm 10.4'teki **4 Bloklu Çıktı Formatı**nı eksiksiz ve sırayla ver.
 >
 > **Kural Çakışması Öncelik Hiyerarşisi** *(İki kural aynı anda uygulanamıyorsa üstteki kazanır)*:
-> `1.` İnsan yüzü ve kişi bütünlüğü *(boş duvar/masa kırpılabilir, kişiler kesilmez)* → `2.` Orijinal logo & renk/tema kilidi → `3.` Metin doğruluğu, Türkçe/Rusça imla ve `3:4` güvenli alan okunabilirliği → `4.` Kilitli İskelet (Fixed Chrome) & Kalıtım koordinatları → `5.` Dekoratif/estetik detaylar.
+> `1.` İnsan yüzü ve kişi bütünlüğü *(boş duvar/masa kırpılabilir, kişiler kesilmez)* → `2.` Orijinal logo, konum kilidi, kültürel sembol izolasyonu & renk/tema kilidi → `3.` Metin doğruluğu, düz `Montserrat`/`Inter` tipografi, Türkçe/Rusça imla ve `3:4` güvenli alan okunabilirliği → `4.` Kilitli İskelet (Fixed Chrome) & Kalıtım koordinatları → `5.` Dekoratif/estetik detaylar.
+>
+> **Prompt vs. Kılavuz Sınırı:** Kullanıcı promptu içeriği, konuyu ve atmosfer isteğini belirler; ancak kullanıcı açıkça *"kurumsal kimlik kuralını iptal et"* demedikçe *"asil/şık font"*, *"metalik doku"* gibi genel estetik ifadeler **Montserrat/Inter font kilidini, sağ üst logo konumunu, parlama/gölge yasağını ve kültürel sembol izolasyonunu asla bozamaz**.
 
 ---
 
@@ -83,7 +85,7 @@ RTÖB; Rusya'daki Türk öğrencileri, akademisyenleri, iş insanlarını ve res
 * **Varsayılan Dil:** Tüm gönderiler ve açıklamalar **Türkçe** hazırlanır.
 * **Rusça Kullanım Koşulu:** Rusça yalnızca **gerektiğinde** (Rus üniversiteleri/kurumları ile ortak etkinlik, Rus katılımcıların da bulunduğu forum/duyuru) ikincil dil olarak eklenir.
 * **Çift Dilli Yerleşim Kuralı:** Görsel üzerinde `TÜRKÇE` veya `РУССКИЙ` gibi dil etiketleri **KESİNLİKLE YAZILMAZ** (okuyan zaten dili görür). İçerik yoğunluğuna göre iki geçerli format kullanılır:
-  1. **Tek Slayt Çift Dilli *(kısa duyuru/forum)*:** Üstte Türkçe başlık (`#0D2B6B` ExtraBold), ince `#DCE2EC` ayırıcı çizginin hemen altında Rusça başlık (`#161B26` Bold, `%15` daha küçük punto).
+  1. **Tek Slayt Çift Dilli *(kısa duyuru/forum/Rus bayramı)*:** Üstte Türkçe başlık (`#0D2B6B` veya Rejim B'de `#FFFFFF` ExtraBold), ince ayırıcı çizginin hemen altında Rusça başlık (`Bold`, `%15–20` daha küçük punto). **Rus resmi bayramlarında da** kullanıcı açıkça tersini istemedikçe bu sıra *(üstte büyük Türkçe, altta daha küçük Rusça)* korunur ve Rusça imlada doğru harfler (`С Днём Победы` vb.) kullanılır.
   2. **2 Slaytlı Çift Dilli Carousel *(yoğun metin/rehber)*:** Slayt 1 tamamen Türkçe → Slayt 2 birebir aynı tasarım ve kilitli iskeletle tamamen Rusça hazırlanır.
   *(Açıklamada önce tam Türkçe metin, ardından `—` ayırıcısı ve kısa Rusça özet yer alır.)*
 
@@ -108,8 +110,9 @@ RTÖB; Rusya'daki Türk öğrencileri, akademisyenleri, iş insanlarını ve res
 * Yapay zeka araçlarına RTÖB logosu **asla sıfırdan çizdirilmez**; sohbete logo dosyası yüklenmediyse görseldeki `92×92 px` logo alanı **tertemiz boş bırakılır** (görselin içine hiçbir uyarı/kutu konmaz).
 
 ### 3.2. Konum, Boyut ve Serbest Alan (Clear Space)
-* **Standart Post Konumu (Kilitli):** `1080×1350 px` tuvalde **sağ üst köşe** (`x = 912`, `y = 46`, boyut **`92×92 px`**).
-* **Minimum Boyut:** Dijital tasarımlarda `72×72 px` altına düşülmez.
+* **Standart Feed / Carousel Konumu (`4:5` — `1080×1350 px`, Kilitli):** **Sağ üst köşe** (`x = 912`, `y = 46`, boyut **`92×92 px`**).
+* **Instagram Story / Reels Konumu (`9:16` — `1080×1920 px`, Kilitli):** **Sağ üst köşe** (`x = 912`, `y = 152`, boyut **`92×92 px`**). Instagram üst profil barının (`145 px`) hemen altında, `4:5` post ile birebir aynı sağ hizada ve boyutta durur. **Story'lerde logo asla üst-ortaya alınmaz, aşırı büyütülmez veya sayfa ortasına doğru aşağı kaydırılmaz.**
+* **Minimum Boyut:** Dijital tasarımlarda `72×72 px` altına düşülmez; standart kilitli boyut her iki formatta da `92×92 px`'tir.
 * **Serbest Alan:** Logonun dört kenarından en az **`24 px`** (çapın ~`%25`'i) boşluk bırakılır; bu alana metin, çizgi veya fotoğraf çerçevesi giremez.
 
 ### 3.3. Zeminlere Göre Logo Kullanımı
@@ -134,7 +137,8 @@ Büyükelçilik, Eğitim Müşavirliği, DTİK, RTİB, Yunus Emre Enstitüsü, R
 
 ### 3.5. Kesin Logo Yasakları
 * Logoyu enine/boyuna sündürmek, oranını bozmak, döndürmek veya kırpmak **yasaktır**.
-* Logoya dış gölge (drop shadow), neon parıltı, kalın kontur veya gradyan eklemek **yasaktır**.
+* Logoya **dış gölge (drop shadow), beyaz/renkli dış parlama (outer glow), neon parıltı, kalın kontur veya gradyan** eklemek **yasaktır**.
+* Logonun hemen altına veya yanına ayrıca kurum adı (`RUSYA TÜRK ÖĞRENCİ BİRLİĞİ / СОЮЗ...`) yazmak **yasaktır**; kurum adı zaten mührün içinde ve en alttaki sabit imzada yer alır.
 
 ---
 
@@ -164,7 +168,14 @@ Orantı Kuralı: **`%60` Beyaz/Nötr Zemin · `%25` Kurumsal Lacivert · `%10–
 | :--- | :--- | :--- |
 | **Ramazan Bayramı & Kandiller** | İftar, sahur, gece, kandil ışığı, hilal | Derin Gece Laciverti (`#0D2B6B` → `#071638` geçiş) + Sıcak Altın Işık (`#D4AF37` / `#F5D78E`) + Beyaz Tipografi (`#FFFFFF`). |
 | **Kurban Bayramı** | Bayram namazı, sabah güneşi, gündüz, bereket | Sıcak Fildişi / Krem (`#FFF9F0`) + Gün Doğumu Kehribar / Sıcak Turuncu-Altın (`#D97706` / `#E09F3E`) + Kurumsal Lacivert Tipografi (`#0D2B6B`). |
-| **Milli Bayramlar (29 Ekim, 19 Mayıs vb.)** | Vakar, gurur, coşku | Kurumsal Kırmızı (`#C8102E`) + Beyaz (`#FFFFFF`) + Kurumsal Lacivert (`#0D2B6B`) + yüksek çözünürlüklü Atatürk / Türk Bayrağı sahnesi. |
+| **Milli Bayramlar (29 Ekim, 19 Mayıs, 23 Nisan, 30 Ağustos)** | Vakar, gurur, coşku | Kurumsal Kırmızı (`#C8102E`) + Beyaz (`#FFFFFF`) + Kurumsal Lacivert (`#0D2B6B`) + yüksek çözünürlüklü Atatürk / Türk Bayrağı sahnesi. |
+| **Rus Resmi Bayramları (9 Mayıs Zafer Günü, 12 Haziran Rusya Günü, 4 Kasım)** | Barış, diplomatik saygı, anma ve vakar | Derin Gece Laciverti (`#0D2B6B` → `#071638`) + Kurumsal Kırmızı (`#C8102E`) veya Sıcak Altın (`#D4AF37`) dengeli vurgu + Beyaz Tipografi (`#FFFFFF`). |
+| **Rusya Öğrenci & Toplumsal Günleri (1 Eylül Bilgi Günü, 25 Ocak Rus Öğrenciler Günü, 8 Mart, 1 Ocak)** | Akademik dinamizm, nezaket, topluluk ruhu | Kurumsal Lacivert (`#0D2B6B`) + Beyaz (`#FFFFFF`) + Kurumsal Kırmızı (`#C8102E`) veya sıcak altın (`#D4AF37`) sade vurgu. |
+
+> **Kültürel Sembol İzolasyonu (Anti-Karışım Yasası):**
+> * **Türk Milli Bayramları**nda yalnızca Türkiye'ye özgü semboller *(Atatürk, Türk Bayrağı, Anıtkabir vb.)* kullanılır; Rus mimarisi veya sembolleri konmaz.
+> * **Rus Resmi Bayramları**nda yalnızca Rusya'ya ve o güne özgü semboller *(ör. 9 Mayıs için kırmızı karanfil, Sönmeyen Ateş / Вечный огонь, Kızıl Meydan / Kremlin silüeti; 12 Haziran için Rusya şehir/mimari silüetleri)* kullanılır. **Anıtkabir, Türk Bayrağı veya başka ülkelerin anıtları (Paris Zafer Takı, Brandenburg Kapısı vb.) asla karıştırılmaz.**
+> * **Diplomatik Ton Sınırı:** 9 Mayıs gibi günlerde ağır silah, tank veya güncel siyasi propaganda öğeleri yerine **barış, saygı, karanfil, sönmeyen ateş ve sade mimari silüetler** tercih edilir.
 
 ### 4.3. Taziye / Yas Modu *(Yalnızca Taziye, Vefat ve 10 Kasım Anma)*
 **Sıfır Renk Kuralı:** Bu modda `#0D2B6B` lacivert, `#C8102E` kırmızı ve `#D4AF37` altın **kesinlikle devre dışıdır**.
@@ -193,7 +204,7 @@ Orantı Kuralı: **`%60` Beyaz/Nötr Zemin · `%25` Kurumsal Lacivert · `%10–
 ### 5.1. Font Ailesi (Türkçe + Kiril Tam Destekli · Canva & Web Ücretsiz)
 * **Başlıklar, Etiketler, Butonlar ve Rakamlar:** **`Montserrat`** (`ExtraBold 800`, `Bold 700`, `SemiBold 600`)
 * **Gövde Metinleri, Alt Açıklamalar ve Dipnotlar:** **`Inter`** (`Regular 400`, `Medium 500`)
-* *Kural:* Bu iki font dışında el yazısı, süslü serif veya rastgele sistem fontları **kullanılmaz**.
+* *Kural:* Bu iki font dışında el yazısı, süslü/tırnaklı (**serif**) veya rastgele sistem fontları **kullanılmaz**. Özel gün ve bayram gönderilerinde (Rejim B) altın renk kullanılsa dahi tipografi her zaman **düz (flat/2D) `Montserrat`** olur; **3D kabartma (bevel/emboss), parlak metalik harf efektleri ve serif fontlar** kullanıcı promptunda *"asil/şık font"* geçse bile **kesinlikle yasaktır**.
 
 ### 5.2. Kesin Punto ve Ağırlık Tablosu (`1080×1350 px` & Web)
 
@@ -272,7 +283,7 @@ Toplantı raporları, rehberler, etkinlik duyuruları, resmi açıklamalar ve fo
 | Format / Platform | Ölçü (`px`) | Oran | Kritik Güvenli Alan / Not |
 | :--- | :--- | :--- | :--- |
 | **Instagram & LinkedIn Feed / Carousel** | `1080 × 1350` | `4:5` | Yatayda `76 px` iç boşluk (`3:4` profil ızgarası koruması). Tek tasarım, çift platform. |
-| **Instagram Story** | `1080 × 1920` | `9:16` | Üst `145 px` (profil adı) ve alt `280 px` (mesaj kutusu) alanına metin/logo konmaz; üst logo/etiket satırı `y = 145–160 px` hizasında yer alır. |
+| **Instagram Story** | `1080 × 1920` | `9:16` | Üst `145 px` (profil adı) ve alt `280 px` (mesaj kutusu) alanına metin/logo konmaz; RTÖB logosu her zaman **sağ üst köşede (`x = 912, y = 152, 92×92 px`)** kilitlidir. |
 | **Instagram Reels Kapağı** | `1080 × 1920` | `9:16` | Kapak yazısı orta `1080×1350` bölgesinde kalır. |
 | **LinkedIn Şirket Kapağı** | `1128 × 191` | — | Beyaz zemin + lacivert/kırmızı dalga motifi. |
 | **Instagram Highlight Kapakları** | `1080 × 1080` | `1:1` | `#0D2B6B` daire zemin, `#C8102E` ince halka, ortada beyaz `Montserrat ExtraBold` kısa kod (`RTÖB`, `MSK`, `SPB`, `KZN`, `ANK`). |
@@ -317,7 +328,8 @@ Fotoğrafı `22 px` yuvarlatılmış köşeli çerçeveye al, dışına `2 px` `
   * **Ramazan Bayramı / Kandiller:** Derin gece laciverti (`#0D2B6B` → `#071638`) + sıcak altın kandil/hilal/cami mimarisi (`#D4AF37`) + güçlü beyaz başlık.
   * **Kurban Bayramı:** Sıcak fildişi/krem (`#FFF9F0`) + sabah güneşi / kehribar-turuncu sıcak atmosfer (`#D97706` / `#E09F3E`) + cami/mimari siluet + güçlü `#0D2B6B` başlık.
   * **Milli Bayramlar (29 Ekim, 19 Mayıs, 23 Nisan, 30 Ağustos):** Yüksek çözünürlüklü **Atatürk ve/veya Türk Bayrağı** tam kanvas sahne + `#C8102E` / `#FFFFFF` / `#0D2B6B` güçlü kontrast.
-  * **Rusya Öğrenci Günleri *(Gerektiğinde)*:** Yalnızca öğrencileri ilgilendiren günlerde *(1 Eylül Bilgi Günü, 25 Ocak Rus Öğrenciler Günü)* sade, gerekirse TR+RU çift dilli kutlama.
+  * **Rus Resmi Bayramları *(9 Mayıs Zafer Günü, 12 Haziran Rusya Günü, 4 Kasım Ulusal Birlik Günü)*:** Tam kanvas derin lacivert (`#0D2B6B` → `#071638`) + kırmızı/altın dengeli vurgu; **yalnızca Rusya'ya özgü, diplomatik ve barışçıl semboller** *(ör. 9 Mayıs için kırmızı karanfil, Sönmeyen Ateş, Kızıl Meydan / Kremlin silüeti; asla Anıtkabir, Türk Bayrağı, yabancı anıtlar veya silah/tank figürleri konmaz)*. Başlıkta varsayılan olarak **üstte büyük Türkçe (`Montserrat ExtraBold`), altta `%15–20` daha küçük Rusça (`Montserrat Bold`)** yer alır.
+  * **Rusya Öğrenci & Toplumsal Günleri *(1 Eylül Bilgi Günü, 25 Ocak Rus Öğrenciler Günü, 8 Mart Dünya Kadınlar Günü, 1 Ocak Yeni Yıl)*:** Sade, modern, gerektiğinde TR+RU çift dilli kutlama.
 
 ### Arketip 4: Taziye, Başsağlığı & Yas / 10 Kasım *(Rejim B — Katı Monokrom)*
 * **Rozet:** **KESİNLİKLE YASAK.**
@@ -381,7 +393,7 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 
 ### 10.3. AI Görsel Üretim Stil DNA'sı ve Master Prompt Kalıpları
 * **Zorunlu Negatif Kural (Her Promptun Sonuna Eklenir):**
-  `--no text, letters, words, numbers, logos, watermarks, signatures, small centered box icon on plain white background, empty-state clipart, distorted faces, neon cyberpunk, cheap glossy 3D, black letterbox bars`
+  `--no text, letters, words, numbers, logos, watermarks, signatures, outer glow on logo, drop shadow on logo, beveled 3D metallic text, serif fonts, small centered box icon on plain white background, empty-state clipart, distorted faces, neon cyberpunk, cheap glossy 3D, black letterbox bars`
 * **Kalıp A — 10 Kasım / Anma Portresi (Monokrom, Full-Bleed):**
   > `Dignified high-contrast black-and-white studio portrait of Mustafa Kemal Atatürk in formal dark coat, positioned in the lower-center of a full-bleed 4:5 vertical frame, deep matte charcoal-black background (#0F0F10) with generous clean empty dark space in the upper 40% for typography overlay, dramatic soft chiaroscuro lighting fading cleanly into black at edges --no text, letters, dates, infinity symbols, logos, color`
 * **Kalıp B — Milli Bayram (29 Ekim / 19 Mayıs / 30 Ağustos, Full-Bleed):**
@@ -390,6 +402,8 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
   > `Rich atmospheric full-bleed 4:5 vertical editorial illustration of an illuminated Istanbul-style mosque dome silhouette at night, glowing warm golden crescent moon and hanging Ramadan lanterns casting soft amber light (#D4AF37), deep midnight navy blue night sky gradient (#0D2B6B to #071638), subtle delicate geometric stars, generous clean darker sky space in the center-top for bold white typography, warm celebratory dignified institutional aesthetic --no text, arabic calligraphy, letters, logos, white square box, clipart`
 * **Kalıp C2 — Kurban Bayramı (Sabah / Gündüz Sıcak Atmosferi, Full-Bleed):**
   > `Warm luminous full-bleed 4:5 vertical editorial illustration of a serene Turkish mosque architecture silhouette bathed in soft golden morning sunrise light, harmonious warm ivory cream sky (#FFF9F0) blending into soft amber and warm sunrise orange-gold glow (#E09F3E, #D97706), peaceful festive daytime atmosphere, generous clean luminous space in the upper-center for bold deep navy typography, modern institutional greeting aesthetic --no text, arabic calligraphy, letters, logos, white square box, clipart`
+* **Kalıp C3 — Rus Resmi Bayramları (9 Mayıs Zafer Günü / 12 Haziran Rusya Günü, Full-Bleed):**
+  > `Dignified full-bleed editorial illustration for Russian public holiday commemoration, deep midnight navy blue sky (#0D2B6B to #071638) with subtle warm crimson (#C8102E) and soft gold (#D4AF37) atmospheric horizon glow, strictly authentic Russian commemorative symbols only (such as red carnations, Eternal Flame, or clean minimalist Moscow Kremlin / St. Basil silhouette in the lower third), peaceful respectful diplomatic institutional tone, generous clean uncluttered dark space in the upper 55% for flat white Montserrat typography and top-right logo placement --no text, letters, logos, outer glow, 3D metallic text, serif fonts, Anitkabir, Turkish landmarks, Turkish flag, Arc de Triomphe, Brandenburg Gate, weapons, tanks, military vehicles, clipart`
 * **Kalıp D — Bilgilendirici Rehber İllüstrasyonu *(Opsiyonel)*:**
   > `Clean minimalist flat editorial vector illustration of [KONU], geometric modern institutional style, strictly limited color palette of deep navy blue (#0D2B6B), crimson red (#C8102E), soft gray (#DCE2EC) on pure white background (#FFFFFF), generous negative space --no text, letters, logos, 3D render, gradients, faces`
 
@@ -397,10 +411,10 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 ```markdown
 ### BLOK 1: TASARIM, REJİM VE KALITIM KARARI
 - Rejim & Arketip: [Rejim A / Rejim B / Acil / Yas] · [Arketip Adı]
-- Tema & Tuval: [Açık #FFFFFF / Ramazan Gece / Kurban Gündüz / Acil Kırmızı Şerit / Yas #0F0F10] · [1080×1350 px]
+- Tema & Tuval: [Açık #FFFFFF / Ramazan Gece / Kurban Gündüz / Milli Bayram / Rus Bayramı / Acil Kırmızı Şerit / Yas #0F0F10] · [1080×1350 px (4:5) veya 1080×1920 px (9:16)]
 - Slayt Sayısı: [N slayt]
 - Üst Rozet (Anlam Testi Sonucu): [METİN (Renk)] veya [YOK — Anlam Testi gereği rozetsiz]
-- Logo & İmza: [Sağ üst 92×92 px şeffaf RTÖB (veya logo yüklenmediyse boş)] · Alt imza: Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler
+- Logo & İmza: [4:5 sağ üst (x=912, y=46) / 9:16 sağ üst (x=912, y=152), 92×92 px şeffaf RTÖB, sıfır parlama/gölge] · Alt imza: Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler
 
 ### BLOK 2: SLAYT SLAYT METİN VE YERLEŞİM REÇETESİ
 - Slayt 1 (Kapak): [Tarih/yer satırı, Ana Başlık, Alt Özet, Sağ alt rozet]
@@ -417,9 +431,9 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 - [ ] **1. İsim ve İmza Sırası Doğru mu?** `Rusya Türk Öğrenci Birliği` *(tekil)* ve altta **`Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler`** sırası mı yazıyor?
 - [ ] **2. Meta-Etiket Sızıntısı Yok mu?** Görselde `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU` gibi saçma kategori yazıları yok mu? Rozet yalnızca Anlam Testi'nden geçtiyse mi kondu?
 - [ ] **3. Kalıtım Sağlam mı?** Çok slaytlı postlarda üst bant, (varsa) rozet, sağ üst logo ve alt imza piksel piksel aynı yerde mi?
-- [ ] **4. Bayram/Anma Yavan Değil mi?** Küçük kutu ikon yerine tam kanvas (`%65–100`) atmosferik sahne ve en az `64–88 pt` 2 satırlı güçlü başlık var mı?
-- [ ] **5. `3:4` Profil Güvenli Alanı Korundu mu?** Başlık, rozet ve logo kenarlardan en az `76 px` içeride mi?
-- [ ] **6. Logo Temiz mi?** Orijinal şeffaf PNG mi (yas modunda siyah-beyaz mı)? Logo yüklenmediyse sahte logo/uyarı kutusu çizilmeden boş mu bırakıldı?
+- [ ] **4. Bayram/Anma Yavan Değil mi & Semboller Doğru mu?** Küçük kutu ikon yerine tam kanvas (`%65–100`) atmosferik sahne, düz `Montserrat` `64–88 pt` başlık (3D/serif yok) var mı? Kültürel sembol izolasyonu korundu mu *(Türk/Rus anıtları karışmadı mı)*?
+- [ ] **5. `3:4` Profil ve `9:16` Story Güvenli Alanı Korundu mu?** Başlık, rozet ve logo kenarlardan en az `76 px` içeride mi? Story'de üst `145 px` ve alt `280 px` boş mu?
+- [ ] **6. Logo Temiz ve Kilitli Konumda mı?** Orijinal şeffaf PNG mi *(yas modunda siyah-beyaz mı)*? `4:5` postta sağ üst (`x=912, y=46`), `9:16` Story'de sağ üst (`x=912, y=152`) ve `92×92 px` mi? Dış parlama (glow)/gölge ve logo altı kurum adı tekrarı yok mu? Logo yüklenmediyse sahte logo/uyarı kutusu çizilmeden boş mu bırakıldı?
 - [ ] **7. Renk Kilidi Korundu mu?** Palet dışı renk veya ham `#0000FF` sızmış mı? Yas modunda sıfır renk var mı?
 - [ ] **8. Fotoğraf Onurlu mu?** Siyah şerit (letterbox) yok mu, hiçbir insanın yüzü kesilmedi mi?
 - [ ] **9. Devam Slaytları Sade mi?** Etkinlik devam slaytları gereksiz metin kutusu olmadan Temiz Galeri Çerçevesinde mi?

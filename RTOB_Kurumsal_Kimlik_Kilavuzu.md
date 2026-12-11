@@ -13,7 +13,7 @@
 > **8 Kırılmaz Ana Yasa:**
 > 1. **Kalıtım Yasası (Fixed Chrome):** Çok slaytlı (Carousel) bir gönderinin 1. slaytından son slaytına kadar **Üst Kurumsal Bant, (varsa) Sol Üst Rozet, Sağ Üst Logo, Alt Çizgi ve Sol Alt İmza** piksel düzeyinde aynı konumda, aynı boyutta ve aynı stilde kalır. Asla yer değiştirmez.
 > 2. **Yayıncı Kimliği ve İmza Sırası Kilidi:** Kullanıcı tarafından açıkça aksi belirtilmedikçe yayıncı kurum her zaman **Rusya Türk Öğrenci Birliği (RTÖB)**'dir. Kullanıcının yüklediği görsellerde başka bir kulüp, marka, üniversite veya kurum logosu yer alsa bile bu görsel yalnızca içerik olarak kullanılır; yayıncı kimliği, hitap dili ve alt imza asla o görsele göre değiştirilemez. Alt imzada her zaman **önce kalıcı kurum adı, sonra geçici platform adresi** yazılır: **`Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler`**. Ters sıra kesinlikle yasaktır.
-> 3. **Meta-Etiket Yasağı & Rozet Anlam Testi:** `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU`, `TAZİYE MESAJI`, `DUYURU KARTI` gibi iç sınıflandırma isimleri görselin hiçbir yerine **ASLA YAZILMAZ**. Üst rozet zorunlu değildir; yalnızca okuyucuya başlıktan farklı ve somut bir bağlam *(şehir adı, seri adı veya acil alarm)* veriyorsa konur.
+> 3. **Meta-Etiket Yasağı & Rozet Anlam Testi:** `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU`, `TAZİYE MESAJI`, `DUYURU KARTI`, `RESMİ DUYURU`, `BASIN AÇIKLAMASI`, `DUYURU`, `TEŞEKKÜR`, `TEŞEKKÜR MESAJI` gibi tür/sınıflandırma isimleri görselin hiçbir yerine **ASLA YAZILMAZ**. Üst rozet zorunlu değildir; yalnızca okuyucuya somut bir bağlam *(şehir/lokasyon adı, seri adı veya acil alarm)* veriyorsa konur, aksi halde sol üst tertemiz boş bırakılır.
 > 4. **Anti-Yavanlık Yasası (İki Görsel Rejim):** Bilgi/haber gönderileri ferah beyaz iskelet kullanır (**Rejim A**). Milli/dini bayramlar ve anmalar ise **duygu/atmosfer gönderisidir (Rejim B)**: Boş beyaz sayfa ortasına küçük kare kutu/clipart ikon koymak **KESİNLİKLE YASAKTIR**; görsel atmosfer tuvalin en az **`%65–100`'ünü** kaplar ve başlık en az `64–84 pt`, 2 satırlı güçlü tipografi olur.
 > 5. **Logo Bağımlılığı, Konum Kilidi ve Güvenlik:** Görsel üreten AI'lara **asla RTÖB logosunu sıfırdan çizdirme**. Orijinal `rtob-logo-seffaf.png` sohbete yüklendiyse **`4:5` postta sağ üst (`x=912, y=46, 92×92 px`)**, **`9:16` Story'de sağ üst (`x=912, y=152, 92×92 px`)** konumuna doğrudan yerleştir; **yüklenmediyse bu `92×92 px` alanı tertemiz boş bırak (görselin içine asla uyarı, kutu veya yer tutucu çizme)** ve yalnızca sohbet metninde tek satırla *"Logo dosyası yüklenmediği için sağ üst boş bırakıldı."* bilgisini ver. Logoya **dış parlama (outer glow), gölge (drop shadow) veya efekt eklemek** ve logonun hemen altına/yanına **kurum adını tekrar yazmak KESİNLİKLE YASAKTIR**.
 > 6. **Fotoğraf Onuru:** Yatay (`4:3` / `16:9`) fotoğraflara **asla siyah şerit (letterbox)** ekleme, fotoğrafı sündürme ve **insan yüzü/kişileri kesme**. *(Boş duvar, tavan, masa veya zemin gibi önemsiz kenar alanları kompozisyonu dengelemek için kontrollü kırpılabilir.)*
@@ -225,9 +225,9 @@ Orantı Kuralı: **`%60` Beyaz/Nötr Zemin · `%25` Kurumsal Lacivert · `%10–
 
 > **ANLAM TESTİ:** *"Sol üstteki rozet, okuyucuya başlıktan farklı ve somut bir bilgi (şehir adı, devam eden seri adı veya acil alarm) veriyor mu? Cevap HAYIR ise rozeti KESİNLİKLE ÇİZME!"*
 
-* **✅ Rozet KONUR:** `MOSKOVA · İSTİŞARE TOPLANTISI` *(şehir + faaliyet)*, `REHBER · VİZE` *(seri adı)*, `ETKİNLİK · KAZAN` *(şehir + etkinlik)*, `İLAN · MOSKOVA` / `İLAN · STAJ` *(topluluk ilanı)*, `ACİL ÇAĞRI` / `KAYIP İLANI` *(kriz alarmı)*.
-* **❌ Rozet KESİNLİKLE KONMAZ:** Ramazan/Kurban Bayramı, Kandiller, Milli Bayramlar, 10 Kasım, Taziye, **Yeni Göreve Başlayan Yetkiliye Tebrik / Hayırlı Olsun**, Öğrenci Başarı Kutlaması, Genel Teşekkür. *(Bu gönderilerde sol üst tertemiz boş kalır; başlık ve görsel zaten her şeyi anlatır.)*
-* **❌ Meta-Etiket Yasağı:** `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU`, `TEBRİK KARTI`, `TAZİYE MESAJI` gibi kılavuz içi kategori adları görsele **ASLA YAZILMAZ**.
+* **✅ Rozet KONUR:** `MOSKOVA · İSTİŞARE TOPLANTISI` *(şehir + faaliyet)*, `REHBER · VİZE` *(seri adı)*, `ETKİNLİK · KAZAN` *(şehir + etkinlik)*, `İLAN · MOSKOVA` / `İLAN · STAJ` *(topluluk ilanı)*, `KAZAN` *(yerel teşekkür veya bilgilendirme yalnızca şehir bağlamı gerektiriyorsa)*, `ACİL ÇAĞRI` / `KAYIP İLANI` *(kriz alarmı)*.
+* **❌ Rozet KESİNLİKLE KONMAZ:** Ramazan/Kurban Bayramı, Kandiller, Milli Bayramlar, 10 Kasım, Taziye, **Yeni Göreve Başlayan Yetkiliye Tebrik / Hayırlı Olsun**, Öğrenci Başarı Kutlaması, **Şehir-Bağımsız Genel Teşekkür ve Genel Kurum Açıklamaları** *(ör. alt dönemlere yardım eden gönüllülere teşekkür; bu gönderilerde sol üst tertemiz boş kalır)*.
+* **❌ Meta-Etiket Yasağı:** `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU`, `TEBRİK KARTI`, `TAZİYE MESAJI`, `DUYURU`, `RESMİ DUYURU`, `BASIN AÇIKLAMASI`, `TEŞEKKÜR`, `TEŞEKKÜR MESAJI` gibi kılavuz içi kategori/tür adları görsele **ASLA YAZILMAZ**.
 * **Geometri *(konduğu durumlarda)*:** Yükseklik `50 px`, köşe `25 px`, kenarlık `2 px`. Kurumsal standart: `#EEF2F9` dolgu + `#0D2B6B` yazı/çerçeve. Vurgu/rehber/etkinlik: `#FDECEF` dolgu + `#C8102E` yazı/çerçeve.
 
 ---
@@ -344,9 +344,9 @@ Fotoğrafı `22 px` yuvarlatılmış köşeli çerçeveye al, dışına `2 px` `
 * **Yerleşim:** Kilitli iskelet içinde büyük etkinlik başlığı ve ortada `#0D2B6B` lacivert yuvarlatılmış bilgi kutusu (`TARİH & SAAT`, `MEKAN`, kırmızı `Kayıt Linki Biyografide →` butonu).
 * **Opsiyonel Kapsam Satırı & Uydurma Veri Yasağı:** Başlık ile lacivert kutu arasındaki alt bilgi satırı (`y = 430`) **isteğe bağlıdır**. Yalnızca kullanıcı promptta açıkça sayı/kapsam verisi *(ör. "25 firma · 200 öğrenci")* verdiyse bu satıra yazılır. Kullanıcı bu bilgiyi vermediyse AI **asla uydurma rakam veya "Staj & Mentorluk" gibi ek slogan yazmaz**; bu satır boş bırakılır ve lacivert bilgi kutusu yukarı çekilerek dengelenir.
 
-### Arketip 6: Resmi Açıklama / Basın Duyurusu / Alıntı *(Rejim A)*
-* **Rozet:** Yalnızca Anlam Testi geçerse Standart Lacivert Pill (`RESMİ DUYURU` / `BASIN AÇIKLAMASI`).
-* **Yerleşim:** Fotoğrafsız bülten düzeni; sol kenarda `16 px` kalın `#0D2B6B` dikey vurgu çizgisi + başlık + max 4 satır öz açıklama + gerekirse son tarih kutusu.
+### Arketip 6: Kurumsal Açıklama, Bilgilendirme & Teşekkür Metni *(Rejim A — Fotoğrafsız Bülten Düzeni)*
+* **Rozet:** Yalnızca somut şehir/lokasyon bağlamı gerekiyorsa Standart Lacivert Pill içine **yalnızca şehir/yer adı** yazılır *(ör. `KAZAN`, `MOSKOVA`)*. **`RESMİ DUYURU`, `BASIN AÇIKLAMASI`, `DUYURU` veya `TEŞEKKÜR` gibi tür etiketleri KESİNLİKLE YAZILMAZ.** Gönderi şehir-bağımsız genel bir teşekkür veya kurum mesajıysa sol üst rozet **tamamen boş bırakılır**.
+* **Yerleşim:** Fotoğrafsız sade bülten düzeni; sol kenarda `16 px` kalın `#0D2B6B` dikey vurgu çizgisi + başlık + temiz paragraf metni *(uzun teşekkür veya bilgilendirme metinleri dahil)* + gerekirse son tarih kutusu.
 
 ### Arketip 7: Acil Durum / Kriz Çağrısı *(Kayıp İlanı, Kan Bağışı, Afet/Yardım, Güvenlik)*
 * **Amaç:** Estetik/süsleme SIFIR — saniyeler içinde okunan maksimum dikkat ve hayati bilgi.
@@ -372,7 +372,7 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 
 1. **Kapı 1 — Hayati / Acil mi?** *(Kayıp, kan, afet, acil güvenlik)* → **Arketip 7 (Acil Durum Modu)**.
 2. **Kapı 2 — Yas / Vefat / Üzüntü mü?** → **Arketip 4 (Yas Monokrom Modu)**.
-3. **Kapı 3 — Duygu / Tebrik / Özel Gün mü?** *(Bayram, yeni göreve başlayan yetkiliye hayırlı olsun, öğrenci başarısı, genel teşekkür)* → **Rozetsiz Duygu Düzeni** *(Gerçek fotoğraf varsa — ör. yeni müşavirin fotoğrafı — Rejim A beyaz temiz çerçeve + **sol üst rozet OLMADAN** sıcak/vakur `Hayırlı Olsun` / `Tebrikler` başlığı; bayram/özel günse Rejim B tam kanvas atmosfer)*.
+3. **Kapı 3 — Duygu / Tebrik / Özel Gün / Teşekkür mü?** *(Bayram, yeni göreve başlayan yetkiliye hayırlı olsun, öğrenci başarısı, teşekkür)* → **Rozetsiz Duygu / Teşekkür Düzeni** *(Gerçek fotoğraf varsa — ör. yeni müşavirin fotoğrafı — Rejim A beyaz temiz çerçeve + **sol üst rozet OLMADAN** sıcak/vakur `Hayırlı Olsun` / `Tebrikler` başlığı; fotoğrafsız uzun teşekkür metniyse **Arketip 6 dikey çizgili bülten düzeni** — yalnızca yerel bir etkinlik teşekkürü ise şehir adı rozeti konur, genel teşekkürlerde sol üst boş kalır; bayram/özel günse Rejim B tam kanvas atmosfer)*.
 4. **Kapı 4 — Bilgi / Haber / Faaliyet / Duyuru / İlan mı?** → Staj, iş, gönüllü veya ekip alımı ilanıysa **Arketip 8 (Kutusuz Kırık Beyaz İlan Düzeni — küçük çağrılarda varsayılan Story `9:16`)**; haber/toplantı/duyuru ise **Rejim A Standart Beyaz İskelet** *(Üst rozet yalnızca Bölüm 5.3 Anlam Testi'nden geçerse konur)*.
 
 ---

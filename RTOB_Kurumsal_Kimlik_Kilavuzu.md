@@ -36,7 +36,7 @@
 5. [Tipografi, Punto Hiyerarşisi ve Rozet Anlam Testi](#5-tipografi-punto-hiyerarşisi-ve-rozet-anlam-testi)
 6. [İki Görsel Rejim, Kilitli İskelet (Fixed Chrome) ve Kalıtım Yasası](#6-i̇ki-görsel-rejim-kilitli-iskelet-fixed-chrome-ve-kalıtım-yasası)
 7. [Fotoğraf Etkileşimi ve En-Boy Oranı Çözüm Rehberi](#7-fotoğraf-etkileşimi-ve-en-boy-oranı-çözüm-rehberi)
-8. [İçerik Arketipleri (7 Temel Tip + Öngörülemeyen Durumlar Kuralı)](#8-i̇çerik-arketipleri-7-temel-tip--öngörülemeyen-durumlar-kuralı)
+8. [İçerik Arketipleri (8 Temel Tip + Öngörülemeyen Durumlar Kuralı)](#8-i̇çerik-arketipleri-8-temel-tip--öngörülemeyen-durumlar-kuralı)
 9. [Web Sitesi Aktarım Özeti (Design Tokens)](#9-web-sitesi-aktarım-özeti-design-tokens)
 10. [Yapay Zeka (AI) Deterministik Üretim Motoru ve Kalite Kontrol](#10-yapay-zeka-ai-deterministik-üretim-motoru-ve-kalite-kontrol)
 
@@ -225,7 +225,7 @@ Orantı Kuralı: **`%60` Beyaz/Nötr Zemin · `%25` Kurumsal Lacivert · `%10–
 
 > **ANLAM TESTİ:** *"Sol üstteki rozet, okuyucuya başlıktan farklı ve somut bir bilgi (şehir adı, devam eden seri adı veya acil alarm) veriyor mu? Cevap HAYIR ise rozeti KESİNLİKLE ÇİZME!"*
 
-* **✅ Rozet KONUR:** `MOSKOVA · İSTİŞARE TOPLANTISI` *(şehir + faaliyet)*, `REHBER · VİZE` *(seri adı)*, `ETKİNLİK · KAZAN` *(şehir + etkinlik)*, `ACİL ÇAĞRI` / `KAYIP İLANI` *(kriz alarmı)*.
+* **✅ Rozet KONUR:** `MOSKOVA · İSTİŞARE TOPLANTISI` *(şehir + faaliyet)*, `REHBER · VİZE` *(seri adı)*, `ETKİNLİK · KAZAN` *(şehir + etkinlik)*, `İLAN · MOSKOVA` / `İLAN · STAJ` *(topluluk ilanı)*, `ACİL ÇAĞRI` / `KAYIP İLANI` *(kriz alarmı)*.
 * **❌ Rozet KESİNLİKLE KONMAZ:** Ramazan/Kurban Bayramı, Kandiller, Milli Bayramlar, 10 Kasım, Taziye, **Yeni Göreve Başlayan Yetkiliye Tebrik / Hayırlı Olsun**, Öğrenci Başarı Kutlaması, Genel Teşekkür. *(Bu gönderilerde sol üst tertemiz boş kalır; başlık ve görsel zaten her şeyi anlatır.)*
 * **❌ Meta-Etiket Yasağı:** `ÖZEL GÜN`, `KUTLAMA`, `BAYRAM POSTU`, `TEBRİK KARTI`, `TAZİYE MESAJI` gibi kılavuz içi kategori adları görsele **ASLA YAZILMAZ**.
 * **Geometri *(konduğu durumlarda)*:** Yükseklik `50 px`, köşe `25 px`, kenarlık `2 px`. Kurumsal standart: `#EEF2F9` dolgu + `#0D2B6B` yazı/çerçeve. Vurgu/rehber/etkinlik: `#FDECEF` dolgu + `#C8102E` yazı/çerçeve.
@@ -253,6 +253,7 @@ Toplantı raporları, rehberler, etkinlik duyuruları, resmi açıklamalar ve fo
 |  |  • Slayt 1 (Fotoğraflı): 4:3 Foto (696px) + Başlık Bloğu   |  |
 |  |  • Slayt 2+ (Galeri):    Dikey ortalı temiz çerçeveli foto |  |
 |  |  • Rehber / Duyuru:      Başlık + Modüler #F4F6FA Kart     |  |
+|  |  • İlan (Arketip 8):     Kırık beyaz zemin, KUTUSUZ açık liste|  |
 |  +------------------------------------------------------------+  |  y = 1180
 |                                                                  |
 |  --------------------------------------------------------------  |  y = 1206 (2px #DCE2EC)
@@ -311,7 +312,7 @@ Fotoğrafı `22 px` yuvarlatılmış köşeli çerçeveye al, dışına `2 px` `
 
 ---
 
-## 8. İçerik Arketipleri (7 Temel Tip + Öngörülemeyen Durumlar Kuralı)
+## 8. İçerik Arketipleri (8 Temel Tip + Öngörülemeyen Durumlar Kuralı)
 
 ### Arketip 1: Durum Raporu / Toplantı & Faaliyet *(Rejim A — Fotoğraflı)*
 * **Rozet:** Standart Lacivert Pill (`[ŞEHİR] · [FAALİYET]`, ör. `MOSKOVA · İSTİŞARE TOPLANTISI`).
@@ -353,13 +354,26 @@ Fotoğrafı `22 px` yuvarlatılmış köşeli çerçeveye al, dışına `2 px` `
   * Üstte ince bant yerine **kalın, tam genişlik kırmızı acil durum şeridi (`#C8102E`, `76 px`)** içinde dev beyaz **`ACİL ÇAĞRI`** / **`KAYIP İLANI`** / **`ACİL DUYURU`**.
   * Altında saf beyaz zemin (`#FFFFFF`), varsa kişinin net/kırpılmamış fotoğrafı (`22 px` çerçeve), kocaman okunaklı **İsim / Kritik Bilgi / İletişim Numarası** (`#161B26` ve `#C8102E` vurgu), sağ üstte/altta RTÖB logosu ve `Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler`.
 
+### Arketip 8: Topluluk İlanı *(Staj, İş, Ekip Alımı, Gönüllü, Burs, Temsilci İlanı)*
+* **Amaç:** İlanları, beyaz kutulu "Rehber/Resmi Duyuru" şablonlarından ilk bakışta ayırmak; kutucuk kalabalığı olmadan sade ama yüksek dikkat çekicilikle aksiyona yönlendirmek.
+* **Feed (`4:5`) vs. Story (`9:16`) Kanal Filtresi:**
+  * **Hızlı / Sınırlı Çağrılar** *(ör. tek etkinlik için 2 gönüllü aranması, kısa süreli destek)* Feed ızgarasını tekdüzeleştirmemek için **varsayılan olarak Story (`9:16`)** hazırlanır.
+  * **Genel / Kapsamlı İlanlar** *(staj/iş ilanı, dönemlik ekip alımı, burs, üniversite temsilciliği)* **Feed (`4:5`) + Story (`9:16`)** olarak üretilir.
+* **Rozet:** Sol üstte kırmızı noktalı Vurgu Pill (**`İLAN · [ŞEHİR/KONU]`**, ör. `İLAN · MOSKOVA & SPB`). *(`AÇIK ÇAĞRI` gibi dolaylı ifadeler yerine doğrudan **`İLAN`** yazılır.)*
+* **Kutusuz Editoryal Yerleşim (Sıfır Konteyner Kuralı):**
+  * **Zemin & Çerçeve:** Ferah kırık beyaz (`#F4F6FA` / `#F6F8FB`) zemin. **Büyük gri kart kutusu veya satır bazlı kutucuk/konteyner KESİNLİKLE ÇİZİLMEZ.**
+  * **Dikkat Çekicilik Öğeleri:** `4:5` Feed'de üstte kırmızı ağırlıklı `12 px` şerit (`#C8102E` + `#0D2B6B`); `9:16` Story'de sol kenar boyunca `14 px` dikey `#C8102E` şerit. İki renkli (`#0D2B6B` + `#C8102E`) güçlü `Montserrat ExtraBold` başlık ve altında `92×8 px` kısa kırmızı vurgu çizgisi.
+  * **Esnek Bilgi Listesi:** İlanın türüne göre **2–4 esnek satır** *(ör. `Alanlar`, `Dönem`, `Dil Koşulu`, `Son Başvuru` veya `Görev`, `Kontenjan`, `Başvuru`)* kutu içine alınmadan yalnızca **`2 px #DCE2EC` yatay çizgilerle** ayrılmış açık liste olarak dizilir; solda kırmızı nokta + gri etiket, sağda koyu metin yer alır.
+  * **Aksiyon (CTA):** Listenin altında tek net `#C8102E` hap buton (`Başvuru Formu Biyografide →` / `Detaylar ve Link İçin DM →`).
+* **Örnek Şablon Dosyaları:** `Örnek Şablonlar/14-Topluluk-Ilani/ilan_feed_4x5.png` ve `ilan_story_9x16.png`.
+
 ### 8.8. Öngörülemeyen "51. Vakalar" İçin 4 Kapılı Genel Karar Ağacı (Fallback)
 Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavirine "Hayırlı Olsun" tebriği, bir öğrencinin uluslararası ödül kazanması, burs itirazı, grup taşınması)* geldiğinde AI uydurma kategori yazmaz; şu **4 kapıdan** birini seçer:
 
 1. **Kapı 1 — Hayati / Acil mi?** *(Kayıp, kan, afet, acil güvenlik)* → **Arketip 7 (Acil Durum Modu)**.
 2. **Kapı 2 — Yas / Vefat / Üzüntü mü?** → **Arketip 4 (Yas Monokrom Modu)**.
 3. **Kapı 3 — Duygu / Tebrik / Özel Gün mü?** *(Bayram, yeni göreve başlayan yetkiliye hayırlı olsun, öğrenci başarısı, genel teşekkür)* → **Rozetsiz Duygu Düzeni** *(Gerçek fotoğraf varsa — ör. yeni müşavirin fotoğrafı — Rejim A beyaz temiz çerçeve + **sol üst rozet OLMADAN** sıcak/vakur `Hayırlı Olsun` / `Tebrikler` başlığı; bayram/özel günse Rejim B tam kanvas atmosfer)*.
-4. **Kapı 4 — Bilgi / Haber / Faaliyet / Duyuru mu?** → **Rejim A Standart Beyaz İskelet** *(Üst rozet yalnızca Bölüm 5.3 Anlam Testi'nden geçerse konur)*.
+4. **Kapı 4 — Bilgi / Haber / Faaliyet / Duyuru / İlan mı?** → Staj, iş, gönüllü veya ekip alımı ilanıysa **Arketip 8 (Kutusuz Kırık Beyaz İlan Düzeni — küçük çağrılarda varsayılan Story `9:16`)**; haber/toplantı/duyuru ise **Rejim A Standart Beyaz İskelet** *(Üst rozet yalnızca Bölüm 5.3 Anlam Testi'nden geçerse konur)*.
 
 ---
 
@@ -385,7 +399,7 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 * **Mod B — Canva Manuel / Hibrit Akışı *(Yedek — %10 Kullanım)*:** Kullanıcı elle Canva'da düzenlemek istediğinde veya AI doğrudan PNG üretemediğinde; AI metinsiz/logosuz görsel promptu + slayt slayt Canva yerleşim reçetesi + hazır caption üretir.
 
 ### 10.2. Zorunlu 5 Adımlı AI Karar Ağacı
-1. **4 Kapılı Sınıflandırma (Bölüm 8.8):** Gelen içerik Acil mi, Yas mı, Duygu/Tebrik/Özel Gün mü, Bilgi/Haber mi? Buna göre Rejim A / Rejim B / Acil / Yas modunu kilitle.
+1. **4 Kapılı Sınıflandırma (Bölüm 8.8):** Gelen içerik Acil mi, Yas mı, Duygu/Tebrik/Özel Gün mü, Bilgi/Duyuru mu, **İlan (Arketip 8)** mı? İlan ise kutusuz Arketip 8 düzenini ve küçük çağrılarda `9:16` Story formatını kilitle; diğerlerinde Rejim A / Rejim B / Acil / Yas modunu seç.
 2. **Rozet Anlam Testi (Bölüm 5.3):** Rozet başlıktan farklı somut bilgi *(şehir/seri/acil alarm)* veriyor mu? Vermiyorsa **rozet çizme**; asla meta-etiket yazma.
 3. **Görsel ve Oran Analizi:** Gerçek fotoğraf varsa oranını (`4:3`, `16:9`, `3:4`, `9:16`) ve sayısını belirle (Slayt 1 Kapak + Slayt 2..N Temiz Galeri Çerçevesi). Fotoğraf yoksa ve içerik Bayram/Anma ise Bölüm 10.3'teki **tam kanvas (full-bleed)** promptu uygula.
 4. **İmza ve Dil Kilidi:** Alt imzayı daima **`Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler`** sırasıyla yaz. Varsayılan Türkçe; yalnızca gerekliyse Rusça ikincil katman ekle.
@@ -411,7 +425,7 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 ```markdown
 ### BLOK 1: TASARIM, REJİM VE KALITIM KARARI
 - Rejim & Arketip: [Rejim A / Rejim B / Acil / Yas] · [Arketip Adı]
-- Tema & Tuval: [Açık #FFFFFF / Ramazan Gece / Kurban Gündüz / Milli Bayram / Rus Bayramı / Acil Kırmızı Şerit / Yas #0F0F10] · [1080×1350 px (4:5) veya 1080×1920 px (9:16)]
+- Tema & Tuval: [Açık #FFFFFF / İlan Kırık Beyaz #F6F8FB (Kutusuz) / Ramazan Gece / Kurban Gündüz / Milli Bayram / Rus Bayramı / Acil Kırmızı Şerit / Yas #0F0F10] · [1080×1350 px (4:5) veya 1080×1920 px (9:16)]
 - Slayt Sayısı: [N slayt]
 - Üst Rozet (Anlam Testi Sonucu): [METİN (Renk)] veya [YOK — Anlam Testi gereği rozetsiz]
 - Logo & İmza: [4:5 sağ üst (x=912, y=46) / 9:16 sağ üst (x=912, y=152), 92×92 px şeffaf RTÖB, sıfır parlama/gölge] · Alt imza: Rusya Türk Öğrenci Birliği  ·  @rusya_ogrenciler

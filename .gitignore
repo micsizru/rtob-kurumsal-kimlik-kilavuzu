@@ -30,3 +30,6 @@ rtob-kurumsal-kimlik/04-Ornek-Tasarimlar/
 
 # Intermediate PDF build artifacts (final PDF is tracked)
 _pdf-build/
+
+# Generated social media outputs
+cikti/

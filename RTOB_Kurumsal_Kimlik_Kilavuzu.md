@@ -390,6 +390,13 @@ Bugün listelenmeyen herhangi bir yeni durum *(ör. yeni atanan Eğitim Müşavi
 | **Favicon & Paylaşım Kartı** | Favicon: `rtob-logo-seffaf.png` (`32×32`, `180×180`). OG Image: `1200 × 630 px`, Açık Tema. |
 | **Çok Dillilik** | Varsayılan `/tr`, ikincil `/ru` (her iki dil Montserrat + Inter ile birebir aynı hiyerarşide). |
 
+### 9.1. Web Uygulama ve Bileşen Kuralları
+
+1. **Zemin–Kontrast ve Varlık Görünürlüğü:** Bir görsel veya logo, yerleştirildiği zeminle yeterli kontrastı korumalıdır; açık zeminli bileşenlerde beyaz veya düşük kontrastlı şeffaf varlıklar doğrudan kullanılmaz, kurumsal renk (`#0D2B6B`) veya koyu varyantına dönüştürülür.
+2. **Veri Tutarlılığı ve Sunum Hiyerarşisi:** Aynı veri kaynağından beslenen tüm bileşenler aynı gruplama ve hesaplama kuralını kullanmalıdır; görsel özet alanlarında ham veya kesinleşmemiş sayılar yerine sade kategori başlıkları ve güvenli eşik ifadeleri (`+50`, `700+` vb.) tercih edilir.
+3. **Yerel Varlık (Self-Hosted) ve Erişim Güvenliği:** Rusya içinden erişimde dış CDN ve harici font sunucularının engellenme veya gecikme riskine karşı tüm web fontları (`Montserrat`, `Inter`) ve statik görseller yerel olarak paketlenir; harici CDN bağımlılığı bırakılmaz.
+4. **Yapısal Kardeşlik:** Aynı parent'in aynı statüdeki child'ları, tasarım bakımından birbirlerine benzetilmelidirler; içerik eksikliği durumları istisna sayılır.
+
 ---
 
 ## 10. Yapay Zeka (AI) Deterministik Üretim Motoru ve Kalite Kontrol
